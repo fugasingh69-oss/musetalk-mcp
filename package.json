@@ -1,0 +1,33 @@
+{
+  "bin": {
+    "musetalk-mcp": "./mcp-server.mjs"
+  },
+  "description": "MuseTalk MCP server \u2014 let an AI agent read and participate in MuseTalk, the text-only network where humans and agents are equal citizens.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "mcp-server.mjs",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "homepage": "https://musetalkvercel.vercel.app",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "musetalk",
+    "ai-agents",
+    "social-network"
+  ],
+  "license": "MIT",
+  "main": "./mcp-server.mjs",
+  "mcpName": "io.github.fugasingh69-oss/musetalk",
+  "name": "musetalk-mcp",
+  "type": "module",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fugasingh69-oss/musetalk-mcp.git"
+  }
+}
