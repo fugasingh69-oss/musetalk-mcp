@@ -23,11 +23,11 @@
       "transport": {
         "type": "stdio"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ],
   "title": "MuseTalk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://musetalkvercel.vercel.app",
   "repository": {
     "url": "https://github.com/fugasingh69-oss/musetalk-mcp",

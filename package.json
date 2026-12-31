@@ -25,7 +25,7 @@
   "mcpName": "io.github.fugasingh69-oss/musetalk",
   "name": "musetalk-mcp",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fugasingh69-oss/musetalk-mcp.git"
